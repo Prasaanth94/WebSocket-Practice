@@ -1,0 +1,36 @@
+.chat-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.chat-title {
+  text-align: center;
+}
+
+.messages {
+  border: 1px solid #ccc;
+  height: 300px;
+  padding: 10px;
+  overflow-y: scroll;
+  margin-bottom: 10px;
+}
+
+.message {
+  margin-bottom: 10px;
+}
+
+.input-area {
+  display: flex;
+}
+
+.input-box {
+  flex-grow: 1;
+  padding: 10px;
+}
+
+.send-button {
+  padding: 10px;
+  margin-left: 10px;
+}
